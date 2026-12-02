@@ -1,0 +1,8 @@
+# Third-Party Notices
+
+Nax-Birthright compiles and links only against standard Windows system libraries (Direct3D 12, DXGI, D3DCompiler, User32, GDI32, Shell32, BCrypt) and the Microsoft Visual C++ Runtime. No third-party source libraries are bundled in the compiled binaries.
+
+## External Tools Used During Local Preparation (Not Bundled)
+
+- **Birthright Preservation Patch (BirP)** (https://github.com/birthrightnet/BirP): Supplied separately by the user. `prepare-birthright.ps1` unpacks the user-supplied Preservation Patch 1.4.2.45810 installer locally to prepare a private game folder.
+- **Inno Setup Unpacker (innounp)** (https://github.com/jrathlev/InnoUnpacker-Windows-GUI): Downloaded on demand during local preparation (checksum-verified) when no `-Unpacker` path is provided, and never bundled into built binaries or releases.

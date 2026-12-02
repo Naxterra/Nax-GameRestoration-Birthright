@@ -1,0 +1,15 @@
+LIBRARY NXGDI
+EXPORTS
+    CreateCompatibleDC=GDI32.CreateCompatibleDC
+    CreateDIBSection=_NaxCreateDIBSection@24
+    CreatePalette=GDI32.CreatePalette
+    DeleteObject=_NaxDeleteObject@4
+    GdiFlush=GDI32.GdiFlush
+    RealizePalette=GDI32.RealizePalette
+    SelectObject=GDI32.SelectObject
+    SelectPalette=GDI32.SelectPalette
+    SetDIBColorTable=GDI32.SetDIBColorTable
+    SetMapMode=GDI32.SetMapMode
+    SetPaletteEntries=GDI32.SetPaletteEntries
+    StretchBlt=_NaxStretchBlt@44
+    UnrealizeObject=GDI32.UnrealizeObject
